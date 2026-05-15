@@ -1,0 +1,12 @@
+backend/venv/
+backend/.hf_cache/
+backend/dataset/
+backend/__pycache__/
+*.pyc
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+.npm-cache/
+data/
+*.h5
+.tools/
